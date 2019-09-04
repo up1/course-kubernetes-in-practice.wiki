@@ -1,8 +1,11 @@
 # Software Requirements
-* [Docker Community Edittion](https://www.docker.com/get-started)
-* [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
-* [MiniKube for Kubernetes cluster on development manchine](https://kubernetes.io/docs/setup/minikube/)
-* [KubeCtl](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
+* [Docker Community Edition](https://www.docker.com/get-started)
+* Kubernetes
+	* [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+	* [MiniKube for Kubernetes cluster on development manchine](https://kubernetes.io/docs/setup/minikube/)
+	* [KubeCtl](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
+* [Visual Studio Code](https://code.visualstudio.com/)
+* [Signup Google Cloud](https://cloud.google.com/) + setting your billing (Get free 200USD)
 
 # Check your system
 
